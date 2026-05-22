@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Canopy Pause — All Iterations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet"/>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #1a2820; font-family: 'DM Sans', sans-serif; overflow: hidden; }
+</style>
+<template id="__bundler_thumbnail" data-bg-color="#1a2820">
+  <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="800" height="500" fill="#1a2820"/>
+    <!-- Title -->
+    <text x="400" y="60" font-family="sans-serif" font-size="28" font-weight="800" fill="#B8E8C8" text-anchor="middle">Canopy Pause</text>
+    <text x="400" y="88" font-family="sans-serif" font-size="13" fill="#5A9462" text-anchor="middle">All Prototype Iterations</text>
+    <!-- 6 phone frames -->
+    <g transform="translate(40,110)">
+      <rect x="0"   y="0" width="95" height="165" rx="12" fill="#2D5A27" opacity="0.9"/>
+      <rect x="115" y="0" width="95" height="165" rx="12" fill="#3F7244" opacity="0.9"/>
+      <rect x="230" y="0" width="95" height="165" rx="12" fill="#45A9C8" opacity="0.9"/>
+      <rect x="345" y="0" width="95" height="165" rx="12" fill="#E8A83A" opacity="0.9"/>
+      <rect x="460" y="0" width="95" height="165" rx="12" fill="#E5604A" opacity="0.9"/>
+      <rect x="575" y="0" width="95" height="165" rx="12" fill="#2D5A27" opacity="0.9"/>
+      <!-- Screen content hints -->
+      <rect x="10"  y="14" width="75" height="8" rx="3" fill="rgba(255,255,255,0.4)"/>
+      <rect x="10"  y="28" width="55" height="6" rx="3" fill="rgba(255,255,255,0.25)"/>
+      <rect x="10"  y="44" width="75" height="55" rx="6" fill="rgba(255,255,255,0.15)"/>
+      <rect x="10"  y="108" width="75" height="18" rx="5" fill="rgba(255,255,255,0.5)"/>
+      <rect x="10"  y="132" width="75" height="14" rx="5" fill="rgba(255,255,255,0.2)"/>
+      <!-- V labels -->
+      <text x="47"  y="195" font-family="sans-serif" font-size="11" fill="#5A9462" text-anchor="middle" font-weight="700">V1</text>
+      <text x="162" y="195" font-family="sans-serif" font-size="11" fill="#5A9462" text-anchor="middle" font-weight="700">V2</text>
+      <text x="277" y="195" font-family="sans-serif" font-size="11" fill="#45A9C8" text-anchor="middle" font-weight="700">V3</text>
+      <text x="392" y="195" font-family="sans-serif" font-size="11" fill="#E8A83A" text-anchor="middle" font-weight="700">V4</text>
+      <text x="507" y="195" font-family="sans-serif" font-size="11" fill="#E5604A" text-anchor="middle" font-weight="700">V5</text>
+      <text x="622" y="195" font-family="sans-serif" font-size="11" fill="#B8E8C8" text-anchor="middle" font-weight="700">V6</text>
+    </g>
+    <!-- Stats row -->
+    <g transform="translate(0,360)">
+      <text x="200" y="30" font-family="sans-serif" font-size="32" fill="#B8E8C8" text-anchor="middle" font-weight="800">74</text>
+      <text x="200" y="52" font-family="sans-serif" font-size="12" fill="#5A9462" text-anchor="middle">Screens</text>
+      <text x="400" y="30" font-family="sans-serif" font-size="32" fill="#B8E8C8" text-anchor="middle" font-weight="800">6</text>
+      <text x="400" y="52" font-family="sans-serif" font-size="12" fill="#5A9462" text-anchor="middle">Iterations</text>
+      <text x="600" y="30" font-family="sans-serif" font-size="32" fill="#B8E8C8" text-anchor="middle" font-weight="800">10</text>
+      <text x="600" y="52" font-family="sans-serif" font-size="12" fill="#5A9462" text-anchor="middle">Participants</text>
+    </g>
+  </svg>
+</template>
+</head>
+<body>
+<div id="root"></div>
+
+<!-- Load all component files in order -->
+<script type="text/babel" src="canopy-shared.jsx"></script>
+<script type="text/babel" src="canopy-proto1.jsx"></script>
+<script type="text/babel" src="canopy-proto2.jsx"></script>
+<script type="text/babel" src="canopy-proto3.jsx"></script>
+<script type="text/babel" src="canopy-proto4.jsx"></script>
+<script type="text/babel" src="canopy-proto5.jsx"></script>
+<script type="text/babel" src="canopy-proto6.jsx"></script>
+<script type="text/babel" src="design-canvas.jsx"></script>
+
+<script type="text/babel">
+// ── Label chip for prototype headers ──────────────────────
+function ProtoLabel({ v, title, sub, color }) {
+  return (
+    <div style={{ fontFamily:"'DM Sans',sans-serif", display:'flex', flexDirection:'column', gap:4 }}>
+      <div style={{ display:'flex', alignItems:'center', gap:8 }}>
+        <div style={{ background: color || '#2D5A27', color:'#fff', borderRadius:20, padding:'4px 12px', fontSize:13, fontWeight:800, letterSpacing:0.5 }}>
+          V{v}
+        </div>
+        <span style={{ fontSize:16, fontWeight:800, color:'#1C2B1E' }}>{title}</span>
+      </div>
+      <div style={{ fontSize:13, color:'#7A8E7C', paddingLeft:4 }}>{sub}</div>
+    </div>
+  );
+}
+
+// ── Evolution badge ───────────────────────────────────────
+function EvolBadge({ children }) {
+  return (
+    <div style={{ fontFamily:"'DM Sans',sans-serif", background:'#FEF4DC', border:'1.5px solid #E8A83A', borderRadius:8, padding:'6px 12px', display:'inline-block' }}>
+      <span style={{ fontSize:12, fontWeight:700, color:'#D9973A' }}>🔄 {children}</span>
+    </div>
+  );
+}
+
+// ── Wrapper that sizes to 375×812 ─────────────────────────
+function Screen({ children }) {
+  return <div style={{ width:375, height:812 }}>{children}</div>;
+}
+
+function App() {
+  return (
+    <DesignCanvas>
+      {/* ═══════════════════════════════════════════════════════
+          PROTOTYPE 1 — Map-First Reset Finder
+      ═══════════════════════════════════════════════════════ */}
+      <DCSection
+        id="proto1"
+        title={<ProtoLabel v={1} title="Map-First Reset Finder" sub="Map-led flow · Numeric comfort scores · Multiple spot cards" color="#2D5A27"/>}
+        note={<EvolBadge>Participants found numeric scores confusing; map felt like too much effort for a quick break</EvolBadge>}
+      >
+        <DCArtboard id="p1-s1" label="Welcome" width={375} height={812}><Screen><P1_Welcome/></Screen></DCArtboard>
+        <DCArtboard id="p1-s2" label="Study Session" width={375} height={812}><Screen><P1_StudySession/></Screen></DCArtboard>
+        <DCArtboard id="p1-s3" label="Break Prompt" width={375} height={812}><Screen><P1_BreakPrompt/></Screen></DCArtboard>
+        <DCArtboard id="p1-s4" label="Task Anchor" width={375} height={812}><Screen><P1_TaskAnchor/></Screen></DCArtboard>
+        <DCArtboard id="p1-s5" label="Start Point" width={375} height={812}><Screen><P1_StartPoint/></Screen></DCArtboard>
+        <DCArtboard id="p1-s6" label="Map + Spots ★" width={375} height={812}><Screen><P1_MapSpots/></Screen></DCArtboard>
+        <DCArtboard id="p1-s7" label="Spot Detail (82/100)" width={375} height={812}><Screen><P1_SpotDetail/></Screen></DCArtboard>
+        <DCArtboard id="p1-s8" label="Route Preview" width={375} height={812}><Screen><P1_RoutePreview/></Screen></DCArtboard>
+        <DCArtboard id="p1-s9" label="Nature Timer" width={375} height={812}><Screen><P1_Timer/></Screen></DCArtboard>
+        <DCArtboard id="p1-s10" label="Return Cue" width={375} height={812}><Screen><P1_ReturnCue/></Screen></DCArtboard>
+        <DCArtboard id="p1-s11" label="Resume Focus" width={375} height={812}><Screen><P1_ResumeFocus/></Screen></DCArtboard>
+        <DCArtboard id="p1-s12" label="Indoor Fallback" width={375} height={812}><Screen><P1_IndoorFallback/></Screen></DCArtboard>
+      </DCSection>
+
+      {/* ═══════════════════════════════════════════════════════
+          PROTOTYPE 2 — Study-Flow First Reset
+      ═══════════════════════════════════════════════════════ */}
+      <DCSection
+        id="proto2"
+        title={<ProtoLabel v={2} title="Study-Flow First Reset" sub="No map · Plain labels (Good now / Warm) · One recommendation card" color="#3F7244"/>}
+        note={<EvolBadge>Removed map. Plain comfort labels. One recommended reset. Privacy note added.</EvolBadge>}
+      >
+        <DCArtboard id="p2-s1" label="Start Focus" width={375} height={812}><Screen><P2_StartFocus/></Screen></DCArtboard>
+        <DCArtboard id="p2-s2" label="Study Session" width={375} height={812}><Screen><P2_StudySession/></Screen></DCArtboard>
+        <DCArtboard id="p2-s3" label="Gentle Prompt" width={375} height={812}><Screen><P2_GentlePrompt/></Screen></DCArtboard>
+        <DCArtboard id="p2-s4" label="Task Anchor" width={375} height={812}><Screen><P2_TaskAnchor/></Screen></DCArtboard>
+        <DCArtboard id="p2-s5" label="Start Point + Privacy" width={375} height={812}><Screen><P2_StartPoint/></Screen></DCArtboard>
+        <DCArtboard id="p2-s6" label="One Recommendation ★" width={375} height={812}><Screen><P2_Recommendation/></Screen></DCArtboard>
+        <DCArtboard id="p2-s7" label="Simple Route" width={375} height={812}><Screen><P2_SimpleRoute/></Screen></DCArtboard>
+        <DCArtboard id="p2-s8" label="Nature Timer" width={375} height={812}><Screen><P2_Timer/></Screen></DCArtboard>
+        <DCArtboard id="p2-s9" label="Return Cue" width={375} height={812}><Screen><P2_ReturnCue/></Screen></DCArtboard>
+        <DCArtboard id="p2-s10" label="Resume Study" width={375} height={812}><Screen><P2_ResumeStudy/></Screen></DCArtboard>
+        <DCArtboard id="p2-s11" label="Indoor / Window Reset" width={375} height={812}><Screen><P2_IndoorReset/></Screen></DCArtboard>
+        <DCArtboard id="p2-s12" label="Group Entry (basic)" width={375} height={812}><Screen><P2_GroupEntry/></Screen></DCArtboard>
+      </DCSection>
+
+      {/* ═══════════════════════════════════════════════════════
+          PROTOTYPE 3 — One-Tap Smart Reset
+      ═══════════════════════════════════════════════════════ */}
+      <DCSection
+        id="proto3"
+        title={<ProtoLabel v={3} title="One-Tap Smart Reset" sub='"Best reset right now" · Journey stages (Walk → Notice → Return) · Trust tags' color="#45A9C8"/>}
+        note={<EvolBadge>App does the comparison work. Walk→Notice→Return stages. "Checked recently" trust language.</EvolBadge>}
+      >
+        <DCArtboard id="p3-s1" label="Focus Session" width={375} height={812}><Screen><P3_FocusSession/></Screen></DCArtboard>
+        <DCArtboard id="p3-s2" label="Task Anchor" width={375} height={812}><Screen><P3_TaskAnchor/></Screen></DCArtboard>
+        <DCArtboard id="p3-s3" label="Smart Rec ★" width={375} height={812}><Screen><P3_SmartRec/></Screen></DCArtboard>
+        <DCArtboard id="p3-s4" label="Why This Spot?" width={375} height={812}><Screen><P3_WhyThisSpot/></Screen></DCArtboard>
+        <DCArtboard id="p3-s5" label="Reset Journey" width={375} height={812}><Screen><P3_ResetJourney/></Screen></DCArtboard>
+        <DCArtboard id="p3-s6" label="Nature Timer" width={375} height={812}><Screen><P3_Timer/></Screen></DCArtboard>
+        <DCArtboard id="p3-s7" label="Return Cue" width={375} height={812}><Screen><P3_ReturnCue/></Screen></DCArtboard>
+        <DCArtboard id="p3-s8" label="Resume Focus" width={375} height={812}><Screen><P3_ResumeFocus/></Screen></DCArtboard>
+        <DCArtboard id="p3-s9" label="Indoor Reset" width={375} height={812}><Screen><P3_IndoorReset/></Screen></DCArtboard>
+        <DCArtboard id="p3-s10" label="Change Start Point" width={375} height={812}><Screen><P3_ChangeStart/></Screen></DCArtboard>
+      </DCSection>
+
+      {/* ═══════════════════════════════════════════════════════
+          PROTOTYPE 4 — Personalised & Group Reset
+      ═══════════════════════════════════════════════════════ */}
+      <DCSection
+        id="proto4"
+        title={<ProtoLabel v={4} title="Personalised & Group Reset" sub="Reset style tiles (Closest / Quietest / Coolest / Indoor) · Full group flow · Capacity wording" color="#E8A83A"/>}
+        note={<EvolBadge>Style selector gives preference control. Group mode with capacity info (Seats 2, space for 4 standing).</EvolBadge>}
+      >
+        <DCArtboard id="p4-s1" label="Focus Session" width={375} height={812}><Screen><P4_FocusSession/></Screen></DCArtboard>
+        <DCArtboard id="p4-s2" label="Task Anchor" width={375} height={812}><Screen><P4_TaskAnchor/></Screen></DCArtboard>
+        <DCArtboard id="p4-s3" label="Style Selector ★" width={375} height={812}><Screen><P4_StyleSelector/></Screen></DCArtboard>
+        <DCArtboard id="p4-s4" label="Style Recommendation" width={375} height={812}><Screen><P4_StyleRec/></Screen></DCArtboard>
+        <DCArtboard id="p4-s5" label="Why This Rec?" width={375} height={812}><Screen><P4_WhyRec/></Screen></DCArtboard>
+        <DCArtboard id="p4-s6" label="Solo Journey" width={375} height={812}><Screen><P4_SoloJourney/></Screen></DCArtboard>
+        <DCArtboard id="p4-s7" label="Group Setup" width={375} height={812}><Screen><P4_GroupSetup/></Screen></DCArtboard>
+        <DCArtboard id="p4-s8" label="Group Rec (Capacity)" width={375} height={812}><Screen><P4_GroupRec/></Screen></DCArtboard>
+        <DCArtboard id="p4-s9" label="Group Timer" width={375} height={812}><Screen><P4_GroupTimer/></Screen></DCArtboard>
+        <DCArtboard id="p4-s10" label="Indoor Fallback" width={375} height={812}><Screen><P4_IndoorFallback/></Screen></DCArtboard>
+      </DCSection>
+
+      {/* ═══════════════════════════════════════════════════════
+          PROTOTYPE 5 — Usual Reset + Shared Timer
+      ═══════════════════════════════════════════════════════ */}
+      <DCSection
+        id="proto5"
+        title={<ProtoLabel v={5} title="Usual Reset + Shared Timer" sub='"Use my usual reset" · Based on your last reset · QR / link / one-phone sharing' color="#E5604A"/>}
+        note={<EvolBadge>Fastest path removes repeated decision-making. Group timer sharing via QR, link, or one phone.</EvolBadge>}
+      >
+        <DCArtboard id="p5-s1" label="Focus Session ★" width={375} height={812}><Screen><P5_FocusSession/></Screen></DCArtboard>
+        <DCArtboard id="p5-s2" label="Task Anchor" width={375} height={812}><Screen><P5_TaskAnchor/></Screen></DCArtboard>
+        <DCArtboard id="p5-s3" label="Usual Rec" width={375} height={812}><Screen><P5_UsualRec/></Screen></DCArtboard>
+        <DCArtboard id="p5-s4" label="Change Style" width={375} height={812}><Screen><P5_ChangeStyle/></Screen></DCArtboard>
+        <DCArtboard id="p5-s5" label="Why This Spot?" width={375} height={812}><Screen><P5_WhyThisSpot/></Screen></DCArtboard>
+        <DCArtboard id="p5-s6" label="Reset Journey" width={375} height={812}><Screen><P5_ResetJourney/></Screen></DCArtboard>
+        <DCArtboard id="p5-s7" label="Nature Timer" width={375} height={812}><Screen><P5_Timer/></Screen></DCArtboard>
+        <DCArtboard id="p5-s8" label="Return Cue" width={375} height={812}><Screen><P5_ReturnCue/></Screen></DCArtboard>
+        <DCArtboard id="p5-s9" label="Resume Focus" width={375} height={812}><Screen><P5_ResumeFocus/></Screen></DCArtboard>
+        <DCArtboard id="p5-s10" label="Indoor Nature" width={375} height={812}><Screen><P5_IndoorNature/></Screen></DCArtboard>
+        <DCArtboard id="p5-s11" label="Group Setup" width={375} height={812}><Screen><P5_GroupSetup/></Screen></DCArtboard>
+        <DCArtboard id="p5-s12" label="Group Rec" width={375} height={812}><Screen><P5_GroupRec/></Screen></DCArtboard>
+        <DCArtboard id="p5-s13" label="Share Timer ★" width={375} height={812}><Screen><P5_ShareTimer/></Screen></DCArtboard>
+        <DCArtboard id="p5-s14" label="Group Return" width={375} height={812}><Screen><P5_GroupReturnCue/></Screen></DCArtboard>
+      </DCSection>
+
+      {/* ═══════════════════════════════════════════════════════
+          PROTOTYPE 6 — Final Study-Safe Nature Reset
+      ═══════════════════════════════════════════════════════ */}
+      <DCSection
+        id="proto6"
+        title={<ProtoLabel v={6} title="Final — Study-Safe Nature Reset" sub="Study Handoff (Before I leave / When I return) · Fully polished · All flows complete" color="#2D5A27"/>}
+        note={<EvolBadge>Final: Study Handoff protects both stopping and restarting. All 16 screens. Evaluation-ready.</EvolBadge>}
+      >
+        <DCArtboard id="p6-s1" label="Focus Session" width={375} height={812}><Screen><P6_FocusSession/></Screen></DCArtboard>
+        <DCArtboard id="p6-s2" label="Study Handoff ★★" width={375} height={812}><Screen><P6_StudyHandoff/></Screen></DCArtboard>
+        <DCArtboard id="p6-s3" label="Usual Rec" width={375} height={812}><Screen><P6_UsualRec/></Screen></DCArtboard>
+        <DCArtboard id="p6-s4" label="Change Style" width={375} height={812}><Screen><P6_ChangeStyle/></Screen></DCArtboard>
+        <DCArtboard id="p6-s5" label="Why This Spot?" width={375} height={812}><Screen><P6_WhyThisSpot/></Screen></DCArtboard>
+        <DCArtboard id="p6-s6" label="Reset Journey" width={375} height={812}><Screen><P6_ResetJourney/></Screen></DCArtboard>
+        <DCArtboard id="p6-s7" label="Nature Timer" width={375} height={812}><Screen><P6_Timer/></Screen></DCArtboard>
+        <DCArtboard id="p6-s8" label="Return Cue" width={375} height={812}><Screen><P6_ReturnCue/></Screen></DCArtboard>
+        <DCArtboard id="p6-s9" label="Resume Focus" width={375} height={812}><Screen><P6_ResumeFocus/></Screen></DCArtboard>
+        <DCArtboard id="p6-s10" label="Indoor Nature Rec" width={375} height={812}><Screen><P6_IndoorRec/></Screen></DCArtboard>
+        <DCArtboard id="p6-s11" label="Indoor Timer" width={375} height={812}><Screen><P6_IndoorTimer/></Screen></DCArtboard>
+        <DCArtboard id="p6-s12" label="Group Setup" width={375} height={812}><Screen><P6_GroupSetup/></Screen></DCArtboard>
+        <DCArtboard id="p6-s13" label="Group Rec" width={375} height={812}><Screen><P6_GroupRec/></Screen></DCArtboard>
+        <DCArtboard id="p6-s14" label="Share Group Timer" width={375} height={812}><Screen><P6_ShareTimer/></Screen></DCArtboard>
+        <DCArtboard id="p6-s15" label="Group Timer" width={375} height={812}><Screen><P6_GroupTimer/></Screen></DCArtboard>
+        <DCArtboard id="p6-s16" label="Group Return" width={375} height={812}><Screen><P6_GroupReturn/></Screen></DCArtboard>
+      </DCSection>
+    </DesignCanvas>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script>
+</body>
+</html>

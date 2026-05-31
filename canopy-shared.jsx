@@ -6,7 +6,7 @@ const C = {
   g100:'#3A6E32', g80:'#52884A', g60:'#6EA060',
   m100:'#B8E8C8', m60:'#D4F0DE', m20:'#EDF9F2',
   paper:'#F5F8F2',
-  ink:'#1C2B1E', ink2:'#3D5040', ink3:'#7A8E7C',
+  ink:'#1C2B1E', ink2:'#314333', ink3:'#536957',
   amb:'#D9973A', amb2:'#FEF4DC',
   sky:'#45A9C8', sky2:'#DCF0F8',
   cor:'#E5604A', cor2:'#FDECEA',
@@ -18,7 +18,7 @@ const F = "'DM Sans', sans-serif";
 function PhoneFrame({ children, bg, noBar }) {
   const b = bg || C.paper;
   return (
-    <div style={{ width:375, height:812, borderRadius:44, border:`2.5px solid ${C.ink}`, overflow:'hidden', background:b, fontFamily:F, display:'flex', flexDirection:'column', boxShadow:'0 12px 40px rgba(0,0,0,0.18)' }}>
+    <div style={{ width:375, height:812, borderRadius:44, clipPath:'inset(0 round 44px)', overflow:'hidden', background:b, fontFamily:F, display:'flex', flexDirection:'column', boxShadow:'none', transform:'translateZ(0)', isolation:'isolate' }}>
       <div style={{ height:44, background:b, display:'flex', alignItems:'center', justifyContent:'space-between', padding:'0 24px', flexShrink:0, position:'relative', zIndex:10 }}>
         <span style={{ fontSize:13, fontWeight:700, color:C.ink }}>9:41</span>
         <div style={{ width:120, height:32, background:noBar?'transparent':C.ink, borderRadius:18, position:'absolute', left:'50%', transform:'translateX(-50%)', top:4 }}/>
@@ -68,7 +68,7 @@ function OutlineBtn({ children, color }) {
 function GhostBtn({ children, color }) {
   return (
     <div style={{ padding:'10px', textAlign:'center', cursor:'pointer' }}>
-      <span style={{ fontSize:14, fontWeight:500, color:color||C.ink3, textDecoration:'underline', textDecorationColor:'transparent' }}>{children}</span>
+      <span style={{ fontSize:14, fontWeight:650, color:color||C.ink3, textDecoration:'underline', textDecorationColor:'transparent' }}>{children}</span>
     </div>
   );
 }
@@ -83,7 +83,7 @@ function AmberBtn({ children }) {
 // ── Tag ──────────────────────────────────────────────────────
 function Tag({ children, bg, color }) {
   return (
-    <span style={{ display:'inline-flex', alignItems:'center', gap:4, background:bg||C.m60, color:color||C.g100, padding:'4px 10px', borderRadius:20, fontSize:12, fontWeight:600, whiteSpace:'nowrap' }}>
+    <span style={{ display:'inline-flex', alignItems:'center', gap:4, background:bg||C.m60, color:color||C.g100, padding:'4px 10px', borderRadius:20, fontSize:12, fontWeight:750, whiteSpace:'nowrap' }}>
       {children}
     </span>
   );
@@ -132,7 +132,7 @@ function TimerCircle({ time, color, sub }) {
   return (
     <div style={{ width:190, height:190, borderRadius:'50%', border:`8px solid ${color||C.g100}`, display:'flex', flexDirection:'column', alignItems:'center', justifyContent:'center', background:`${color||C.g100}10`, boxShadow:`0 0 0 18px ${C.m20}` }}>
       <div style={{ fontSize:54, fontWeight:800, color:color||C.g100, letterSpacing:-2, lineHeight:1 }}>{time}</div>
-      <div style={{ fontSize:13, color:C.ink3, fontWeight:500, marginTop:2 }}>{sub||'remaining'}</div>
+      <div style={{ fontSize:13, color:C.ink3, fontWeight:650, marginTop:2 }}>{sub||'remaining'}</div>
     </div>
   );
 }
@@ -226,8 +226,8 @@ function StyleTile({ icon, label, desc, selected, color }) {
 function NaturePrompt({ text, bg }) {
   return (
     <div style={{ background:bg||C.m20, borderRadius:14, padding:'16px', border:`1px solid ${C.m100}` }}>
-      <div style={{ fontSize:11, fontWeight:700, color:C.g80, marginBottom:6, letterSpacing:1, textTransform:'uppercase' }}>Notice</div>
-      <div style={{ fontSize:15, color:C.ink, fontWeight:500, lineHeight:1.5, fontStyle:'italic' }}>"{text}"</div>
+      <div style={{ fontSize:11, fontWeight:800, color:C.g100, marginBottom:6, letterSpacing:1, textTransform:'uppercase' }}>Notice</div>
+      <div style={{ fontSize:15, color:C.ink, fontWeight:650, lineHeight:1.5, fontStyle:'italic' }}>"{text}"</div>
     </div>
   );
 }
@@ -236,7 +236,7 @@ function NaturePrompt({ text, bg }) {
 function AnchorChip({ label, value }) {
   return (
     <div style={{ background:C.m20, borderRadius:12, padding:'10px 14px', border:`1px solid ${C.m100}` }}>
-      <div style={{ fontSize:11, fontWeight:700, color:C.g80, marginBottom:3 }}>{label}</div>
+      <div style={{ fontSize:11, fontWeight:800, color:C.g100, marginBottom:3 }}>{label}</div>
       <div style={{ fontSize:14, fontWeight:600, color:C.ink }}>{value}</div>
     </div>
   );

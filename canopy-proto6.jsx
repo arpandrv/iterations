@@ -12,20 +12,20 @@ function P6_FocusSession() {
           <AppLogo size={36}/>
           <Row style={{ marginTop:14, justifyContent:'space-between', alignItems:'flex-end' }}>
             <div>
-              <div style={{ fontSize:11, color:`${C.wht}88`, fontWeight:700, letterSpacing:1, marginBottom:2 }}>FOCUS TIME</div>
+              <div style={{ fontSize:11, color:`${C.wht}dd`, fontWeight:700, letterSpacing:1, marginBottom:2 }}>FOCUS TIME</div>
               <div style={{ fontSize:40, fontWeight:800, color:C.wht, letterSpacing:-2 }}>1:47</div>
-              <div style={{ fontSize:12, color:`${C.wht}77` }}>Accounting — Questions 1–10</div>
+              <div style={{ fontSize:12, color:`${C.wht}d6` }}>Accounting — Questions 1–10</div>
             </div>
             <Badge color={C.m100}>Good now</Badge>
           </Row>
           <div style={{ marginTop:10, background:'rgba(255,255,255,0.12)', borderRadius:10, padding:'8px 12px' }}>
             <Row style={{ justifyContent:'space-between' }}>
               <div>
-                <div style={{ fontSize:11, color:`${C.wht}77` }}>USUAL RESET</div>
+                <div style={{ fontSize:11, color:`${C.wht}d6` }}>USUAL RESET</div>
                 <div style={{ fontSize:13, fontWeight:700, color:C.wht }}>🌿 Coolest · Library Courtyard</div>
-                <div style={{ fontSize:11, color:`${C.wht}66` }}>Based on your last reset. Change anytime.</div>
+                <div style={{ fontSize:11, color:`${C.wht}cc` }}>Based on your last reset. Change anytime.</div>
               </div>
-              <span style={{ fontSize:12, color:`${C.wht}77`, cursor:'pointer' }}>Change</span>
+              <span style={{ fontSize:12, color:`${C.wht}d6`, cursor:'pointer' }}>Change</span>
             </Row>
           </div>
         </div>
@@ -33,7 +33,7 @@ function P6_FocusSession() {
           {/* PRIMARY */}
           <div style={{ background:C.g100, borderRadius:16, padding:'18px 20px', cursor:'pointer', boxShadow:`0 4px 16px ${C.g100}44` }}>
             <div style={{ fontSize:17, fontWeight:800, color:C.wht }}>Use my usual reset</div>
-            <div style={{ fontSize:13, color:`${C.wht}bb`, marginTop:2 }}>Pause after your current task? · ~7 min total</div>
+            <div style={{ fontSize:13, color:`${C.wht}e5`, marginTop:2 }}>Pause after your current task? · ~7 min total</div>
           </div>
           {/* Secondary */}
           <Row style={{ gap:8 }}>
@@ -290,7 +290,7 @@ function P6_ReturnCue() {
           <ProgressSteps steps={['Walk','Notice','Return']} cur={2}/>
           <div style={{ textAlign:'center', marginTop:10 }}>
             <div style={{ fontSize:26, fontWeight:800, color:C.wht }}>Time to head back</div>
-            <div style={{ fontSize:14, color:`${C.wht}bb`, marginTop:4 }}>About 2 min back to the library</div>
+            <div style={{ fontSize:14, color:`${C.wht}e5`, marginTop:4 }}>About 2 min back to the library</div>
           </div>
         </div>
         <Stack pad="18px" gap={12} style={{ flex:1 }}>
@@ -385,9 +385,9 @@ function P6_IndoorTimer() {
       <div style={{ background:`linear-gradient(135deg,${C.sky},#3498B8)`, padding:'16px 20px 20px', flexShrink:0 }}>
         <Row style={{ justifyContent:'space-between', alignItems:'center' }}>
           <Tag bg="rgba(255,255,255,0.22)" color={C.wht}>🪟 Indoor Nature Reset</Tag>
-          <span style={{ fontSize:12, color:`${C.wht}bb`, fontWeight:600 }}>5 min</span>
+          <span style={{ fontSize:12, color:`${C.wht}e5`, fontWeight:700 }}>5 min</span>
         </Row>
-        <div style={{ marginTop:8, fontSize:12, color:`${C.wht}99` }}>Library entrance window seats</div>
+        <div style={{ marginTop:8, fontSize:12, color:`${C.wht}dc` }}>Library entrance window seats</div>
       </div>
       <div style={{ flex:1, display:'flex', flexDirection:'column', alignItems:'center', justifyContent:'center', padding:'20px', gap:16 }}>
         <TimerCircle time="05:00" color={C.sky} sub="remaining"/>
@@ -566,7 +566,7 @@ function P6_GroupTimer() {
           <Tag bg="rgba(255,255,255,0.22)" color={C.wht}>👥 Group Reset</Tag>
           <Tag bg="rgba(255,255,255,0.15)" color={C.wht}>3 people</Tag>
         </Row>
-        <div style={{ marginTop:8, fontSize:12, color:`${C.wht}99` }}>Library Courtyard · Shared timer</div>
+        <div style={{ marginTop:8, fontSize:12, color:`${C.wht}dc` }}>Library Courtyard · Shared timer</div>
       </div>
       <div style={{ flex:1, display:'flex', flexDirection:'column', alignItems:'center', justifyContent:'center', padding:'20px', gap:14 }}>
         <TimerCircle time="07:00" color={C.g80}/>
@@ -596,7 +596,7 @@ function P6_GroupReturn() {
       <div style={{ background:`linear-gradient(135deg,${C.g100},${C.g80})`, padding:'24px 24px 22px', textAlign:'center', flexShrink:0 }}>
         <div style={{ fontSize:36 }}>🌿</div>
         <div style={{ fontSize:22, fontWeight:800, color:C.wht, marginTop:10 }}>Group reset complete!</div>
-        <div style={{ fontSize:13, color:`${C.wht}bb`, marginTop:4 }}>About 2 min back to the library</div>
+        <div style={{ fontSize:13, color:`${C.wht}e5`, marginTop:4 }}>About 2 min back to the library</div>
       </div>
       <Stack pad="18px" gap={12} style={{ flex:1 }}>
         <Card>
